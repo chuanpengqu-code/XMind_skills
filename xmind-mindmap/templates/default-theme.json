@@ -1,0 +1,261 @@
+{
+  "map": {
+    "id": "92ee778d-2d44-4d4c-a2d6-519303f18447",
+    "properties": {
+      "svg:fill": "#ffffff",
+      "multi-line-colors": "#FF6B6B #FF9F69 #97D3B6 #88E2D7 #6FD0F9 #E18BEE",
+      "color-list": "#FF6B6B #FF9F69 #97D3B6 #88E2D7 #6FD0F9 #E18BEE",
+      "line-tapered": "none"
+    }
+  },
+  "centralTopic": {
+    "id": "a3e48bb0-74d3-4182-a675-88f4571d60e7",
+    "properties": {
+      "fo:font-family": "NeverMind",
+      "fo:font-size": "28pt",
+      "fo:font-weight": "600",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "center",
+      "svg:fill": "#000000",
+      "fill-pattern": "solid",
+      "line-width": "2pt",
+      "line-color": "#ADADAD",
+      "line-pattern": "solid",
+      "border-line-color": "#000000",
+      "border-line-width": "0pt",
+      "border-line-pattern": "inherited",
+      "shape-class": "org.xmind.topicShape.roundedRect",
+      "line-class": "org.xmind.branchConnection.roundedfold",
+      "arrow-end-class": "org.xmind.arrowShape.none",
+      "alignment-by-level": "actived"
+    }
+  },
+  "mainTopic": {
+    "id": "4a163512-7f32-4d65-90b5-7d4295315f3f",
+    "properties": {
+      "fo:font-family": "NeverMind",
+      "fo:font-size": "18pt",
+      "fo:font-weight": "600",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "left",
+      "svg:fill": "inherited",
+      "fill-pattern": "solid",
+      "line-width": "inherited",
+      "line-color": "inherited",
+      "line-pattern": "inherited",
+      "border-line-color": "inherited",
+      "border-line-width": "0pt",
+      "border-line-pattern": "inherited",
+      "shape-class": "org.xmind.topicShape.roundedRect",
+      "line-class": "org.xmind.branchConnection.roundedElbow",
+      "arrow-end-class": "inherited",
+      "alignment-by-level": "inherited"
+    }
+  },
+  "subTopic": {
+    "id": "4158c52b-34d0-4dbf-b27f-2331408a94d1",
+    "properties": {
+      "fo:font-family": "NeverMind",
+      "fo:font-size": "14pt",
+      "fo:font-weight": "400",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "left",
+      "svg:fill": "inherited",
+      "fill-pattern": "solid",
+      "line-width": "inherited",
+      "line-color": "inherited",
+      "line-pattern": "inherited",
+      "border-line-color": "inherited",
+      "border-line-width": "0pt",
+      "border-line-pattern": "inherited",
+      "shape-class": "org.xmind.topicShape.roundedRect",
+      "line-class": "org.xmind.branchConnection.roundedElbow",
+      "arrow-end-class": "inherited",
+      "alignment-by-level": "inherited"
+    }
+  },
+  "floatingTopic": {
+    "id": "e980ec1f-d4fd-4ad4-ac21-bd9b492c4f0a",
+    "properties": {
+      "fo:font-family": "Montserrat",
+      "fo:font-size": "14pt",
+      "fo:font-weight": "normal",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "center",
+      "svg:fill": "#EEEBEE",
+      "fill-pattern": "solid",
+      "line-width": "inherited",
+      "line-color": "inherited",
+      "line-pattern": "solid",
+      "border-line-color": "#EEEBEE",
+      "border-line-width": "0pt",
+      "border-line-pattern": "inherited",
+      "shape-class": "org.xmind.topicShape.roundedRect",
+      "line-class": "org.xmind.branchConnection.roundedElbow",
+      "arrow-end-class": "org.xmind.arrowShape.none",
+      "alignment-by-level": "inherited"
+    }
+  },
+  "summaryTopic": {
+    "id": "652e2839-5f30-4a25-ba20-c3d3cbcde062",
+    "properties": {
+      "fo:font-family": "Montserrat",
+      "fo:font-size": "14pt",
+      "fo:font-weight": "400",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "center",
+      "svg:fill": "#000000",
+      "fill-pattern": "none",
+      "line-width": "inherited",
+      "line-color": "inherited",
+      "line-pattern": "inherited",
+      "border-line-color": "#000000",
+      "border-line-width": "inherited",
+      "border-line-pattern": "inherited",
+      "shape-class": "org.xmind.topicShape.roundedRect",
+      "line-class": "org.xmind.branchConnection.roundedElbow",
+      "arrow-end-class": "inherited",
+      "alignment-by-level": "inherited"
+    }
+  },
+  "calloutTopic": {
+    "id": "3a65af84-0d08-46b6-92ee-4b25398bec10",
+    "properties": {
+      "fo:font-family": "NeverMind",
+      "fo:font-size": "14pt",
+      "fo:font-weight": "600",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "left",
+      "svg:fill": "#000000",
+      "fill-pattern": "solid",
+      "line-width": "inherited",
+      "line-color": "inherited",
+      "line-pattern": "inherited",
+      "border-line-color": "#000000",
+      "border-line-width": "inherited",
+      "border-line-pattern": "inherited",
+      "shape-class": "org.xmind.topicShape.ellipse",
+      "line-class": "org.xmind.branchConnection.roundedElbow",
+      "arrow-end-class": "inherited",
+      "alignment-by-level": "inherited"
+    }
+  },
+  "importantTopic": {
+    "id": "fb2da129-dcfd-4dbe-83cf-7e8dcfd8961c",
+    "properties": {
+      "fo:font-weight": "bold",
+      "svg:fill": "#7F00AC",
+      "fill-pattern": "solid",
+      "border-line-color": "#7F00AC",
+      "border-line-width": "0"
+    }
+  },
+  "minorTopic": {
+    "id": "bf25aa41-1733-4033-b07d-2cc5d7d6b5b4",
+    "properties": {
+      "fo:font-weight": "bold",
+      "svg:fill": "#82004A",
+      "fill-pattern": "solid",
+      "border-line-color": "#82004A",
+      "border-line-width": "0"
+    }
+  },
+  "expiredTopic": {
+    "id": "21ecaef0-2a56-4699-900a-3f4f25eef67c",
+    "properties": {
+      "fo:text-decoration": "line-through",
+      "fill-pattern": "none"
+    }
+  },
+  "boundary": {
+    "id": "f93e0ac5-977d-431b-abfb-7615fc140c23",
+    "properties": {
+      "fo:font-family": "NeverMind",
+      "fo:font-size": "14pt",
+      "fo:font-weight": "600",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "center",
+      "svg:fill": "#9B9B9B",
+      "fill-pattern": "solid",
+      "line-width": "2",
+      "line-color": "#00000066",
+      "line-pattern": "dash",
+      "shape-class": "org.xmind.boundaryShape.roundedRect"
+    }
+  },
+  "zone": {
+    "id": "360935cd-09c2-4c4e-b0a5-3bee807adb80",
+    "properties": {
+      "fo:font-family": "NeverMind, sans-serif, Microsoft YaHei, PingFang SC, Microsoft JhengHei, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji",
+      "fo:font-size": "12",
+      "fo:font-weight": "400",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "left",
+      "svg:fill": "#9b9b9b33",
+      "fill-pattern": "none",
+      "border-line-color": "#00000066",
+      "border-line-width": "2pt",
+      "border-line-pattern": "dash"
+    }
+  },
+  "summary": {
+    "id": "051c6beb-7855-4853-a6c3-25731f293a06",
+    "properties": {
+      "line-width": "2pt",
+      "line-color": "#000000",
+      "line-pattern": "solid",
+      "shape-class": "org.xmind.summaryShape.square"
+    }
+  },
+  "relationship": {
+    "id": "744b2b49-2dac-4d3a-b201-a2c7582823c5",
+    "properties": {
+      "fo:font-family": "NeverMind",
+      "fo:font-size": "13pt",
+      "fo:font-weight": "600",
+      "fo:font-style": "normal",
+      "fo:color": "inherited",
+      "fo:text-transform": "manual",
+      "fo:text-decoration": "none",
+      "fo:text-align": "center",
+      "line-width": "2",
+      "line-color": "#00000066",
+      "line-pattern": "dash",
+      "shape-class": "org.xmind.relationshipShape.curved",
+      "arrow-begin-class": "org.xmind.arrowShape.none",
+      "arrow-end-class": "org.xmind.arrowShape.triangle"
+    }
+  },
+  "level3": {
+    "id": "e2310576-fcf4-429d-a3c3-a095e00f659a",
+    "properties": {
+      "alignment-by-level": "inherited"
+    }
+  },
+  "skeletonThemeId": "a148ee55687bdfc44af2fa5f16",
+  "colorThemeId": "Dawn-#ffffff-MULTI_LINE_COLORS"
+}

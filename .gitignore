@@ -1,0 +1,5 @@
+# Generated deliverables and test scratch files
+outputs/
+xmind-mindmap/tests/_tmp/
+xmind-mindmap/tests/__pycache__/
+work/

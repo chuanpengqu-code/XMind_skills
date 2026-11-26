@@ -1,0 +1,6 @@
+interface:
+  display_name: "XMind Mindmap"
+  short_description: "Generate and edit XMind mind maps"
+  default_prompt: "Use $xmind-mindmap to turn this requirement into an editable XMind file."
+policy:
+  allow_implicit_invocation: true

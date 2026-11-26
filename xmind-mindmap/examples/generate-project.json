@@ -1,0 +1,36 @@
+{
+  "title": "产品发布计划",
+  "sheets": [
+    {
+      "id": "sheet-product-launch",
+      "title": "产品发布计划",
+      "rootTopic": {
+        "id": "product-launch",
+        "title": "产品发布计划",
+        "children": [
+          {
+            "id": "research",
+            "title": "调研与定位",
+            "children": [
+              {"id": "persona", "title": "用户画像", "children": []},
+              {"id": "competitive", "title": "竞品分析", "children": []}
+            ]
+          },
+          {
+            "id": "project-plan",
+            "title": "执行计划",
+            "children": [
+              {"id": "content", "title": "内容准备", "children": []},
+              {"id": "release", "title": "上线发布", "children": []}
+            ]
+          },
+          {
+            "id": "risks",
+            "title": "风险与应对",
+            "children": []
+          }
+        ]
+      }
+    }
+  ]
+}
